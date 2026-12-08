@@ -39,7 +39,5 @@ projectFilesBackup/
 
 *.jks
 node_modules
-.env
-.env.*
 !.env.example
-/.vscode/
+config.bat
